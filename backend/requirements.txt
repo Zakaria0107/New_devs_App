@@ -18,7 +18,8 @@ pytz
 redis>=5.0.0
 requests
 sendgrid
-sqlalchemy>=2.0.0
+# [SETUP FIX] BEFORE: sqlalchemy>=2.0.0  (missing greenlet, required by the async engine)
+sqlalchemy[asyncio]>=2.0.0
 supabase
 tenacity>=8.0.0
 uvicorn[standard]
